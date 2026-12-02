@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: src
+Version: 0.0.1
+Summary: An MLOps project for productionizing models
+Author: Asit Kumar Sahoo
+Author-email: Asit Kumar Sahoo <sahooasit621@gmail.com>
+Dynamic: author
