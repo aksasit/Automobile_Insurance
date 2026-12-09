@@ -3,3 +3,5 @@ template.py
 .venv/
 .env
 crashcourse.md
+notebooks/data.csv
+logs/
